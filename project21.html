@@ -1,0 +1,101 @@
+<html>
+    <head>
+        <style>
+            body{
+                background:radial-gradient(rgb(194, 103, 194),rgb(180, 134, 180),rgb(189, 156, 189))
+            }
+            h1{text-align: center;
+            text-shadow: 2px 2px 3px rgb(22, 21, 21) ;
+            }
+            *{ 
+                text-transform:uppercase;
+                font-style: italic;
+                font-weight: bold;
+               text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to my fun page!</h1>
+        <p>life is full of amazing moments and exciting adventures.</p>
+        <p>every day is new opportunity to learn something new.</p>
+        <p>take a deep breath, smile ,and enjoy the prevent moment.</p>
+        <p>fill your day with happiness, laughter and good memories.</p>
+        <p>Stay curios, stay creative and never stop dreaming big!</p>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        
+        <script>
+            var day;
+             switch(new Date().getDay()){
+                case 0:
+                    day= "Sunday";
+                    break;
+                case 1:
+                    day= "Monday";
+                    break;
+                case 2:
+                    day="tuesday";
+                    break;
+                case 3:
+                    day="Wednesday";
+                    break;
+                case 4:
+                    day= "Thursday";
+                    break;
+                case 5:
+                    day="Friday";
+                    break;
+                case 6:
+                    day="Saturday";
+            
+             }
+             document.getElementById("demo").innerHTML="day :  " + day;
+            var now =new Date();
+             var month ;
+              switch(now.getMonth()){
+                case 0:
+                    month= "january";
+                    break;
+                case 1:
+                    month="febuary";
+                    break;
+                 case 2:
+                    month="march";
+                    break;
+                case 3:
+                    month="april";
+                    break;
+                case 4:
+                    month="may";
+                    break;
+                case 5:
+                    month="june";
+                    break;
+
+                case 6:
+                    month="july";
+                    break;
+                case 7:
+                   month="August";
+                break;
+                case 8:
+                    month="september";
+                    break;
+                case 9:
+                    month="october";
+                    break;
+                case 10:
+                    month="november";
+                    break;
+               case 11:
+                  month="december";
+                default: monthName ="";
+              }
+              
+              document.getElementById("demo1").innerHTML="Month:  " + month;
+        </script>
+
+
+    </body>
+</html>
